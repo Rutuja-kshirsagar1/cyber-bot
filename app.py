@@ -822,8 +822,7 @@ def answer(question, history, kb):
             if checked["removed"]:
                 if len(re.sub(r"\W+", "", text)) < 25:
                     text, actions = UNVERIFIED_FALLBACK, NO_ANSWER_ACTIONS
-                else:
-                    text += "\n\n_ℹ️ I left out details I couldn't verify from our website._"
+  
             label = {"general": "general", "hybrid": "hybrid", "unavailable": "assist"}.get(mode, "")
             return typewriter(text), actions, chips, footer, label
         except Exception as e:  # never hide why the AI call failed
