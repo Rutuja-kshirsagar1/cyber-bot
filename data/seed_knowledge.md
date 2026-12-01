@@ -99,9 +99,13 @@ Graphic Designing internship: skills covered are Photoshop, CorelDraw and Adobe 
 
 ## HR internship
 HR Internship is for candidates who are pursuing an MBA, in the day shift.
+-what you learn 
+Recruitment & Selection, Resume Screening, Interview Management, Onboarding, Employee Engagement, HR Operations,Payroll Management,Training & Development,Performance Management.
 
 ## Data analytics internship
-Data Analytics is listed as an internship track, but the website does not list its topics, fees or duration. Please contact the team for details.
+- Python: Data analysis using NumPy and Pandas.
+- Excel, SQL, Power BI, Data Cleaning, EDA, Data Visualization, Statistics,
+- Real-World Projects: Analyzing datasets and solving practical problems.
 
 ## Job openings - current vacancies
 Current openings (2 vacancies each): Python Development, MERN Stack, MEAN Stack, Java Development, PHP Development, Dot Net Development, Human Resources (HR), Android Development, Graphic Designing and Digital Marketing.
@@ -159,3 +163,37 @@ There is no single "web development" internship; web development is covered thro
 
 ## Graphic design and UI/UX services
 Graphic Designing and UI/UX Design are part of Cyberathon's service offering, alongside web design, web development, mobile apps and digital marketing.
+
+## Software Products 
+E-Commerce Solutions ,Smart School Management System, Clinic CRM , Transport Management System , Pharma Suite , Real Estate Management System , Learning Management System (LMS), Customer Management System (CRM) , Enterprise Resource Planning (ERP), Hotel Management System 
+
+
+## E-Commerce Solutions
+Software solutions for online businesses to manage products, orders, payments, customers, inventory, and sales through digital platforms.
+
+## Smart School Management System
+A digital platform that simplifies school operations, including student records, attendance, examinations, fees, timetables, and communication between teachers, students, and parents.
+
+## Clinic CRM
+A software solution designed to manage clinic operations, including patient records, appointments, doctor schedules, billing, and patient communication.
+
+## Transport Management System
+A platform to manage transportation operations, including vehicle tracking, route planning, driver details, trip scheduling, fuel records, and logistics.
+
+## Pharma Suite
+Software designed for pharmaceutical businesses to manage medicine inventory, sales, purchases, billing, stock tracking, and expiry management.
+
+## Real Estate Management System
+A platform that helps manage properties, buyers, sellers, rental agreements, property listings, inquiries, and transactions.
+
+## Learning Management System (LMS)
+An online learning platform that allows institutions and organizations to create courses, share study materials, conduct assessments, track student progress, and manage learning activities.
+
+## Customer Management System (CRM)
+A solution that helps businesses manage customer information, leads, interactions, follow-ups, sales activities, and customer relationships.
+
+## Enterprise Resource Planning (ERP)
+An integrated software system that manages different business operations, such as finance, HR, inventory, sales, purchases, and production in one centralized platform.
+
+## Hotel Management System
+Software that simplifies hotel operations, including room bookings, reservations, check-ins, check-outs, guest records, billing, and housekeeping management.
