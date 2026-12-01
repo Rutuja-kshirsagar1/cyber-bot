@@ -894,13 +894,13 @@ for idx, m in enumerate(msgs):
         if m.get("footer"):
             st.markdown(m["footer"])
         if m.get("label") == "general":
-            st.caption("🌐 General answer from AI knowledge — not taken from Cyberathon's website.")
+            st.caption("🌐 General answer.")
         elif m.get("label") == "assist":
-            st.caption("ℹ️ This isn't on our website. The suggestions above are general guidance, not an official Cyberathon statement.")
+            st.caption("ℹ️  Not an official Cyberathon statement.")
         elif m.get("label") == "hybrid":
-            st.caption("🌐 The general explanation comes from AI knowledge; Cyberathon details come from our website.")
+            st.caption("🌐 The general explanation comes from AI knowledge.")
         if m.get("note"):
-            st.caption("⚠️ The AI service isn't responding right now, so this is a basic answer.")
+            st.caption("⚠️ The AI service isn't responding right now, ask later.")
     if idx == len(msgs) - 1 and m["role"] == "assistant" and m.get("chips") and not typed:
         st.markdown('<div class="chips-title">You may also ask</div>', unsafe_allow_html=True)
         ccols = st.columns(len(m["chips"]))
